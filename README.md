@@ -1,6 +1,6 @@
 #  👋 Hi, I'm Vishwjeet Manwar
 
-A self-taught AI engineer focused on NLP, retrieval systems, and reliable LLM-powered applications.
+A CS & AI student focused on NLP, language models, and building AI that works reliably in the real world.
 
 ## Current Focus
 
